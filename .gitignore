@@ -1,0 +1,14 @@
+# Visual Studio temporary files, build results, and .vs folder
+.vs/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.exe
+*.obj
+*.idb
+*.log
+*.db
+*.VC.db
+*.VC.opendb
